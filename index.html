@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kampanye OSIS SMKN 1 Purwosari 2025/2026</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #fff;
+      overflow-x: hidden;
+      background: black;
+    }
+
+    /* Background Bintang Bergerak */
+    .stars {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: -1;
+      background: black;
+      overflow: hidden;
+    }
+    .star {
+      position: absolute;
+      width: 2px; height: 2px;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 3s infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: bold;
+      text-shadow: 0 0 10px #60a5fa, 0 0 20px #3b82f6;
+    }
+
+    /* Container Calon */
+    .calon-container {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin: 2rem 1rem;
+    }
+    .calon {
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      backdrop-filter: blur(8px);
+      padding: 1.5rem;
+      text-align: center;
+      width: 300px;
+      max-width: 90vw;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease-in-out;
+    }
+    .calon img {
+      width: 200px;
+      max-width: 80%;
+      height: auto;
+      object-fit: contain;
+      animation: float 3s ease-in-out infinite;
+    }
+    .calon:hover {
+      transform: scale(1.05);
+    }
+    .calon h2 {
+      margin-top: 1rem;
+      font-size: 1.5rem;
+      color: #93c5fd;
+      text-shadow: 0 0 8px #3b82f6, 0 0 15px #2563eb;
+      animation: glow 2s infinite alternate;
+    }
+    .role {
+      font-size: 1rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+      color: #fbbf24;
+      text-shadow: 0 0 8px #facc15, 0 0 15px #f59e0b;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    @keyframes glow {
+      from { opacity: 0.6; }
+      to { opacity: 1; }
+    }
+
+    .section {
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      backdrop-filter: blur(6px);
+      margin: 1.5rem auto;
+      padding: 1.5rem;
+      width: 90%;
+      max-width: 800px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+    .section h3 {
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+      color: #60a5fa;
+      text-shadow: 0 0 6px #3b82f6;
+    }
+    ul {
+      margin-left: 1.5rem;
+      color: #e5e7eb;
+    }
+    p {
+      color: #f3f4f6;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      .calon img { width: 160px; }
+      .calon h2 { font-size: 1.2rem; }
+      .role { font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Background Bintang -->
+  <div class="stars" id="stars"></div>
+
+  <header>
+    <h1>Pasangan Calon Ketua & Wakil Ketua OSIS<br>SMKN 1 Purwosari 2025/2026</h1>
+  </header>
+
+  <div class="calon-container">
+    <div class="calon">
+      <div class="role">Calon Ketua OSIS</div>
+      <img src="zidan (1).png" alt="Calon Ketua">
+      <h2>Aqila Zidane N.A</h2>
+    </div>
+    <div class="calon">
+      <div class="role">Calon Wakil Ketua OSIS</div>
+      <img src="lidya.png" alt="Calon Wakil">
+      <h2>Maulidya Nirmala K.</h2>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Visi</h3>
+    <p>
+      Mewujudkan Pengurus OSIS sebagai Inspirator & Pelopor dalam pembentukan karakter Siswa & siswi dengan berdasar kepada Nila-nilai Pancasila, Serta menjadikan OSIS sebagai wadah untuk menampung Minat & Bakat Siswa-Siswi
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>Misi</h3>
+    <ul>
+      <li>Mengimplementasikan Nilai Religiusitas melalui program keagamaan yang dilaksanakan oleh sekolah</li>
+      <li>Membentuk sebuah struktur OSIS yang bertugas untuk Penelitian & Perkembangan Organisasi (Divisi Litbang) </li>
+      <li>Membangun struktur organisasi OSIS yang terstruktur dengan ekstrakurikuler </li>
+      <li>Mengoptimalkan Setiap Program kerja yang ada </li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>Program Kerja</h3>
+    <ul>
+      <li>Mengadakan kegiatan "music break" yaitu saat jumat  bersih akan diputarkan sebuah lagu hal ini diharapkan menjadi sarana untuk refreshing</li>
+      <li>Mengoptimalkan seluruh sosial media OSIS agar penataan nya lebih terstruktur dan berisi konten-konten tentang segala hal di ranah SMK sebagai basis Pendidikan Vokasional</li>
+      <li>Merancang latgab ekstrakurikuler dengan tujuan membangun Tali Persaudaraan & Menjaga Solidaritas OSIS & Seluruh Ekstrakurikuler dengan menyesuaikan kondisi</li>
+      <li>Disetiap momentum Hari Besar Keagamaan/Nasional akan tersaji beberapa FunFact di sosial media OSIS</li>
+      <li>Penyaringan duta tingkat sekolah dengan nama “Andi & Marta”, untuk mempersiapkan kompetisi yang diselenggarakan lembaga pemerintah</li>
+      <li>Menyediakan Kotak Saran untuk menampung Ide, Kritik dan Aspirasi dari seluruh Siswa-Siswi</li>
+    </ul>
+  </div>
+
+  <script>
+    // Membuat bintang acak
+    const stars = document.getElementById('stars');
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      stars.appendChild(star);
+    }
+  </script>
+</body>
+</html>
